@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Text Mirror</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 300px;
+            margin-bottom: 15px;
+        }
+
+        #output-mirror {
+            font-size: 18px;
+            color: blue;
+            border: 1px solid #ccc;
+            padding: 10px;
+            width: 300px;
+            min-height: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Live Text Mirror</h2>
+
+    <!--Input-->
+    <input type="text" id="source-input" placeholder="Type here...">
+
+    <!--Output-->
+    <p id="output-mirror"></p>
+
+    <script>
+
+        //Select elements
+        const input = document.getElementById("source-input");
+        const output = document.getElementById("output-mirror");
+
+        //1. Keydown - restrict 'q'
+        input.addEventListener("keydown", function (e) {
+            if (e.key === "q" || e.key === "Q") {
+                e.preventDefault();
+                console.log("Q is restricted.");
+            }
+        });
+
+        //2. Keyup - mirror text
+        input.addEventListener("keyup", function (e) {
+            output.textContent = e.target.value;
+        });
+    </script>
+    
+</body>
+</html>

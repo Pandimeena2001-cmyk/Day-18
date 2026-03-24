@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Eligibility</title>
+</head>
+<body>
+
+    <h1>Employee Eligibility</h1>
+    <p>Check the Console for Output.</p>
+
+    <script>
+
+        //1. Declare employees array
+        const employees = [
+            {id: "E101", salary: 50000},
+            {id: "E102", salary: 75000},
+            {id: "E103", salary: 65000}
+        ];
+
+        // 2 & 3. Filter high salary employees and map their IDs
+        const highPaidIDs = employees
+          .filter(emp => emp.salary > 60000)
+          .map(emp => emp.id);
+
+       //4. Log result
+       console.log("Eligible Employee IDs:", highPaidIDs);   
+    </script>
+    
+</body>
+</html>

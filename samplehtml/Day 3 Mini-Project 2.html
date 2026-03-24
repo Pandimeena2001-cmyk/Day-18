@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application Form</title>
+</head>
+<body>
+    <h1>Software Developer- Job Application</h1>
+
+    <form method="post" action="#">
+        
+        <p>
+            <label for="role">Application Role</label><br>
+            <input type="text" id="fullname" name="fullname" required placeholder="Enter your name">
+        </p>
+        
+         <p>
+            <label for="role">Application Form</label><br>
+            <select id="role" name="role">
+                <option value="frontend">Frondend Developer</option>
+                <option value="backend">Backend Developer</option>
+                <option value="fullstack">Full Stack Developer</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Experience Level:</label><br>
+
+            <input type="radio" id="entry" name="experience" value="entry">
+            <label for="entry">Entry Level</label>
+
+            <input type="radio" id="senior" name="experience" value="senior">
+            <label for="senior">Senior Level</label>
+        </p>
+
+        <p>
+            <label for="coverletter">Cover Letter:</label><br>
+            <textarea id="coverletter" name="coverletter" rows="5" cols="40" placeholder="Write your cover here..."></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Submit Application</button>
+        </p>
+    </form>
+    
+</body>
+</html>

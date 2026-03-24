@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 18 Practice</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!--Button-->
+    <button id="color-btn">Change Color</button>
+
+    <!--Box-->
+    <div id="box"></div>
+
+    <!--Input-->
+    <input type="text" id="text-input" placeholder="Type something...">
+
+    <!--Form-->
+    <form id="myForm">
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        //1. Select elements
+        const colorBtn = document.getElementById("color-btn");
+        const box = document.getElementById("box");
+        const inputField = document.getElementById("text-input");
+        const form = document.getElementById("myForm");
+
+        //2. Click event - change box color
+        colorBtn.addEventListener("click", function () {
+            box.style.backgroundColor = "red";
+            console.log("Box color changed to red");
+        });
+
+        //3. Keyup event - log input value
+        inputField.addEventListener("keyup", function (e) {
+            console.log("Input value:", e.target.value);
+        });
+
+        //4. Form submit - prevent default
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            console.log("Form submission blocked.");
+        });
+
+        //5. Mouseover - add border
+        box.addEventListener("mouseover", function () {
+            box.style.border = "2px solid black";
+            console.log("Mouse over box");
+        });
+
+        //6. Mouseout - remove border
+        box.addEventListener("mouseout", function () {
+            box.style.border = "";
+            console.log("Mouse left box");
+        });
+
+
+    </script>
+    
+</body>
+</html>

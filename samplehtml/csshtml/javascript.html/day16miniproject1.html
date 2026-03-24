@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Item Constructor</title>
+</head>
+<body>
+
+    <h1>Inventory Item Constructor</h1>
+    <p>Open the Console and See the Output.</p>
+
+    <script>
+
+        //1. Create ProductItem object
+        const productItem = {
+            name: "Laptop",
+            basePrice: 50000,
+            taxRate: 0.05,
+
+            calculateTaxedPrice: function() {
+                return this.basePrice + (this.basePrice * this.taxRate);
+            }
+        };
+
+        //2. Call the method and log final price
+        const finalPrice = productItem.calculateTaxedPrice();
+        console.log("Final Price(with tax):",finalPrice);
+
+        //3. Convert object to JSON string
+        const jsonString = JSON.stringify(productItem);
+        console.log("JSON String:",jsonString);
+    </script>
+    
+</body>
+</html>

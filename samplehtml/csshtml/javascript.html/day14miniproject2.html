@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Processor and Validator</title>
+</head>
+<body>
+
+    <h1>Array Processor and Validator</h1>
+    <p>Open the console to see the output.</p>
+
+    <script>
+
+        // 1. Arrow function (implicit return)
+const isValidArray = arr => arr.length > 3;
+
+
+// 2. Function declaration
+function processList(arr) {
+    if (isValidArray(arr)) {
+        console.log("Array length:", arr.length);
+    } else {
+        console.log("List is too short to process.");
+    }
+}
+
+
+// 3. Testing with two arrays
+
+// Array with 2 items
+processList([1, 2]);
+
+// Array with 5 items
+processList([10, 20, 30, 40, 50]);
+    </script>
+    
+</body>
+</html>

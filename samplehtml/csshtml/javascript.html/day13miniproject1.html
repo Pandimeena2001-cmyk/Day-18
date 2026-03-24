@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Aggregator</title>
+</head>
+<body>
+
+    <h1>Data Aggregator</h1>
+    <p>Open the console to see the output.</p>
+
+    <script>
+
+        //1. Declare the array
+        const quizScores = [88, 95, 76, 100, 92];
+
+        //2. Declare the totalScore
+        let totalScore = 0;
+
+        //3. Use for loop to calculate total
+        for(let i=0; i < quizScores.length; i++) {
+            totalScore += quizScores[i];
+        }
+
+        //4. Calculate Average
+        let averageScore = totalScore / quizScores.length;
+
+        //5. Log results
+        console.log("Total Score:", totalScore);
+        console.log("Average Score:", averageScore);
+    </script>
+    
+</body>
+</html>

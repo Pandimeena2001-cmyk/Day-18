@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 7 Pratice Display & Position</title>
+
+    <style>
+        p{
+            display: inline;
+            background-color: lightblue;
+            padding: 5px;
+        }
+
+        p{
+            display: inline-block;
+            width: 200px;
+            background-color: lightgreen;
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        #container{
+            position: relative;
+            border: 2px solid black;
+            padding: 20px;
+            margin-bottom: 100px;
+            z-index: index 5;
+        }
+
+        #container p:first-child{
+            position: relative;
+            top: 10px;
+        }
+
+        #container p:first-child{
+            position:absolute;
+            top: 0;
+            left: 0;
+            background-color: lightcoral;
+        }
+
+        #fixed-button{
+            position:fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: black;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            z-index: 10;
+        }
+
+        #link-group a:hover{
+            background-color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Day 7 CSS Display & Position Practice</h1>
+
+    <div id="container">
+        <p>This is the first paragraph. It will move using CSS positioning. </p>
+        <p>This is the second paragraph inside the container.</p>
+    </div>
+
+    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nobis nisi molestias eaque laudantium ullam sed expedita facere cumque quis perspiciatis vel illo, placeat unde vero, necessitatibus exercitationem qui quisquam.</P>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis magni excepturi similique aut amet possimus tempore qui! Voluptatum totam, adipisci quibusdam dolores ex exercitationem quae recusandae fuga eum soluta suscipit?</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam, omnis dicta. Maiores modi alias soluta consequuntur eligendi unde eos error minima cumque, eaque illo sed corrupti doloremque? Quia, ducimus modi!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut incidunt tenetur consequuntur distinctio unde commodi ullam sequi qui officia debitis obcaecati eum, perspiciatis quidem saepe, voluptatum necessitatibus quaerat architecto magni.</p>
+    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque itaque asperiores dicta, delectus sunt nobis ducimus corrupti perspiciatis nulla consectetur amet minus, labore consequatur. Vero tenetur nesciunt corrupti ipsa reprehenderit!</P>
+    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil laborum odio distinctio dignissimos cumque nisi nulla nam vero est delectus, et libero illo voluptate perspiciatis sequi quibusdam deserunt! Sit, harum.</P>
+
+    <div id="link-group">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div id="fixed-button">
+        Help
+    </div>
+</body>
+</html>

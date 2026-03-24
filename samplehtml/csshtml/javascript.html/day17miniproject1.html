@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Image Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f4f4f4;
+    }
+
+    #gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 50px;
+    }
+
+    .gallery-item {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+
+    /* Highlight class */
+    .border-highlight {
+      border: 5px solid gold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Dynamic Image Gallery</h1>
+
+  <!-- Image Gallery -->
+  <div id="gallery">
+    <img src="deepal-tamang-5oF7d_hPJG4-unsplash.jpg" class="gallery-item">
+    <img src="tirza-van-dijk-o1SKqmgSDbg-unsplash.jpg" class="gallery-item">
+    <img src="web-design-technology-browsing-programming-concept.jpg" class="gallery-item">
+  </div>
+
+  <script>
+    // Select all images
+    const images = document.querySelectorAll('.gallery-item');
+
+    // Loop through images
+    for (let i = 0; i < images.length; i++) {
+      // First image - add border highlight
+      if (i === 0) {
+        images[i].classList.add('border-highlight');
+      }
+
+      // Second image - add alt attribute
+      if (i === 1) {
+        images[i].setAttribute('alt', 'This is the second gallery image');
+      }
+    }
+  </script>
+
+</body>
+</html>

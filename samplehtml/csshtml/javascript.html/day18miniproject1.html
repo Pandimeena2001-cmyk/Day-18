@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Toggler</title>
+
+    <style>
+        #toggle-image {
+            width: 300px;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        #toggle-image:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Click the Image to Toggle</h2>
+
+    <img
+     id="toggle-image"
+     src="tirza-van-dijk-o1SKqmgSDbg-unsplash.jpg"
+     data-alt-src="web-design-technology-browsing-programming-concept.jpg"
+     alt="Toggle Image"  
+     >
+
+     <script>
+        //select the image
+        const image = document.getElementById("toggle-image");
+
+        //Store original src
+        const originalSrc = image.src;
+
+        //Add click event
+        image.addEventListener("click", function (){
+            const currentSrc = image.src;
+            const altSrc = image.getAttribute("data-alt-src");
+
+        //Toggle logic
+        if(currentSrc === altSrc) {
+         image.src = originalSrc;
+         console.log("Switched to original image");
+        } else {
+            image.src = altSrc;
+            console.log("Switched to alternate image");
+        }
+        });
+     </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 10 Practice- Responsive Design</title>
+
+    <style>
+
+        body{
+            background-color: lightcoral;
+            font-family: Arial, sans-serif;
+        }
+
+        #main-container{
+            width: 90%;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        p{
+            line-height: 1.6;
+        }
+
+        img{
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        @media (min-width:1200px){
+            body{
+                background-color: lightblue;
+            }
+            #main-container{
+                width: 70%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-container">
+
+        <h2>Responsive Web Design Example</h2>
+
+        <p>
+            Responsive Web Design ensures that web pages look good on all devices,
+            including mobile phones, tablets, and desktops
+        </p>
+
+        <p>
+            Using the mobile-first approach means designing the mobile layout first, 
+            then adding styles for larger screens using media queries.
+        </p>
+
+        <p>
+            This example demonstrates how the background color and font size change
+            at different screen sizes.
+        </p>
+
+        <img src="cute-baby-born.jpg" alt="baby image">
+        
+    </div>
+    
+</body>
+</html>

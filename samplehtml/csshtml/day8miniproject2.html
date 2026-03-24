@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Photo Gallery</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,#3f2f2d,#fce4ec);
+            text-align: center;
+        }
+
+        h1{
+            margin-top: 30px;
+            color: #333;
+        }
+
+        .gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .gallery-item{
+            width: 150px;
+            height: 150px;
+            margin: 10px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 3px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0,2);
+            transition: transform 0.3s, box-showdow 0.3s;
+        }
+
+        .gallery-item:hover{
+            transform: scale(1,1);
+            box-shadow: 0 8px 15px rgba(0,0,0,0,3);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Simple Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <img src="cute-baby-born.jpg" class="gallery-item" alt="Photo 1">
+        <img src="deepal-tamang-5oF7d_hPJG4-unsplash.jpg" class="gallery-item" alt="Photo 2">
+        <img src="tirza-van-dijk-o1SKqmgSDbg-unsplash.jpg" class="gallery-item" alt="Photo 3">
+        <img src="web-design-technology-browsing-programming-concept.jpg" class="gallery-item" alt="Photo 4">
+        <img src="youtube.jpeg" class="gallery-item" alt="Photo 5">
+        <img src="ryunosuke-kikuno-cFxUZ7UAf-c-unsplash.jpg" class="gallery-item" alt="Photo 6">
+            
+    </div>
+    
+</body>
+</html>

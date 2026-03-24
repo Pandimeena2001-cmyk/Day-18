@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>Day 12 JavaScript Practice</title>
+</head>
+<body>
+
+    <h1>Day 12 JavaScript Practice</h1>
+    <p>Open the browser console to see the results.</p>
+
+    <script>
+
+        // 1. Arithmetic Calculation
+const num1 = 25;
+const num2 = 4;
+let remainder = num1 % num2;
+console.log("Remainder:", remainder);
+
+// 2. Assignment Shorthand
+let counter = 10;
+counter += 5;
+console.log("Counter value:", counter);
+
+// 3. Strict Equality
+console.log("5 === '5' :", 5 === "5");
+
+// 4. Logical OR Condition
+const isWeekend = false;
+const isHoliday = true;
+
+if (isWeekend || isHoliday) {
+    console.log("Time to relax!");
+}
+
+// 5. Basic if/else
+const trafficLight = "red";
+
+if (trafficLight === "red") {
+    console.log("Stop!");
+} else {
+    console.log("Go!");
+}
+
+// 6. else if Chain
+if (trafficLight === "red") {
+    console.log("Stop!");
+} else if (trafficLight === "yellow") {
+    console.log("Slow Down.");
+} else {
+    console.log("Go!");
+}
+
+// 7. Complex AND Condition
+const isRaining = true;
+const hasUmbrella = false;
+
+if (isRaining && !hasUmbrella) {
+    console.log("Stay inside.");
+}
+
+// 8. Switch Setup
+const productCode = "PRO";
+
+switch (productCode) {
+    case "PRO":
+        console.log("Processor");
+        break;
+    case "RAM":
+        console.log("Memory");
+        break;
+    default:
+        console.log("Unknown Device");
+}
+
+// 9. Greater Than / Equal To
+const studentScore = 75;
+
+if (studentScore >= 50) {
+    console.log("Passed");
+}
+
+// 10. Combined Logic (NOT operator)
+const hasError = false;
+
+if (!hasError) {
+    console.log("System Clear");
+}
+    </script>
+    
+</body>
+</html>

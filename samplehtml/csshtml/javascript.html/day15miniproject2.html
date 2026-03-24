@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Tools </title>
+</head>
+<body>
+
+    <h1>Transation Tools</h1>
+    <p>Check the Console for Output.</p>
+
+    <script>
+
+        //1. Declare transaction array
+        const transaction = [
+            {name: "Product A", unitSold: 10},
+            {name: "Product B", unitSold: 25},
+            {name: "Product c", unitSold: 15}
+        ];
+
+        // 2 & 3. Use reduce to sum unitSold 
+        const totalUnits = transaction.reduce((total, item) => {
+            return total + item.unitSold;
+        }, 0);
+
+        //4. Log result
+        console.log("Total Units Sold:",totalUnits);
+    </script>
+    
+</body>
+</html>

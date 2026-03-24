@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Input Field</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 40px;
+        }
+
+        div{
+            margin-bottom: 15px;
+        }
+
+        label{
+            display: block;
+            font-weight:bold;
+            margin-bottom: 5px;
+        }
+
+        .styled-input{
+            width: 300px;
+            padding: 8px 12px;
+            border: 1px solid #ccc;
+            margin: 5px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .styled-input:focus{
+            border-color: #3498db;
+            outline: none;
+            box-shadow: 0 0 5px rgba(red, green, blue, alpha);
+        }
+    </style>
+</head>
+<body>
+    <h2>User Information</h2>
+
+    <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" class="styled-input" placeholder="Enter Your Name">
+    </div>
+
+    <p>The text shows spacing below the input field container. </p>
+    
+</body>
+</html>

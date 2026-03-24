@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #aaa;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      padding: 0 60px;
+    }
+
+    .left {
+      flex: 1;
+      animation: fadeInLeft 1.5s ease;
+    }
+
+    .left img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      filter: grayscale(100%);
+      transition: 0.5s;
+    }
+
+    .left img:hover {
+      filter: grayscale(0);
+      transform: scale(1.05);
+    }
+
+    .right {
+      flex: 1;
+      animation: fadeInRight 1.5s ease;
+    }
+
+    .right h2 {
+      font-size: 60px;
+      line-height: 1.2;
+    }
+
+    .right p {
+      margin: 20px 0;
+      color: #aaa;
+      max-width: 400px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-right: 10px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .primary {
+      background: #fff;
+      color: #000;
+    }
+
+    .primary:hover {
+      background: #ccc;
+    }
+
+    .secondary {
+      border: 1px solid #fff;
+      color: #fff;
+    }
+
+    .secondary:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    @keyframes fadeInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+      }
+
+      .right h2 {
+        font-size: 40px;
+      }
+
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Photo</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="left">
+    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1" alt="profile">
+  </div>
+
+  <div class="right">
+    <h2>My<br>Portfolio</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+    <a href="#" class="btn primary">Explore Now</a>
+    <a href="#" class="btn secondary">Play Video</a>
+  </div>
+</section>
+
+</body>
+</html>

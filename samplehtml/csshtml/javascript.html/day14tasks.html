@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 14 JavaScript Practice</title>
+</head>
+<body>
+
+    <h1>Day 14 JavaScript Practice</h1>
+    <p>Open the console to see the output.</p>
+
+    <script>
+
+       //1. Simple Declaration
+       function logGreeting() {
+        console.log("Hello from the function!");
+       } 
+       logGreeting();
+
+       //2. Return Value
+       function getPi() {
+        return 3.14159;
+       }
+       console.log(getPi());
+
+       //3. Function with Parameter
+       function sayName(name) {
+        console.log("Hello," + name + "!");
+       }
+       sayName("Meena");
+
+       //4. Function with Two Parameter
+       function multiply(a,b) {
+        return a * b;
+       }
+       console.log(multiply(5,3));
+
+       //5. Arrow Function 
+       const subtract = (a, b) => {
+        return a - b;
+       };
+       console.log(subtract(10,4));
+
+       //6. Arrow Function (Implicit Return)
+       const divide = (a,b) => a / b;
+       console.log(divide(10,2));
+
+       //7.Arrow Function (Single Parameter Shorthand)
+       const double = x => x * 2;
+       console.log(double(6));
+
+       //8. No Argument Return
+       console.log(divide());
+
+       //9. Default Parameter
+       function sayName(name = "Stranger") {
+        console.log("Hello," + name + "!");
+       }
+       sayName();
+
+       //10. Using a Variable for Return
+       function checkStatus() {
+        return true;
+       }
+       if(checkStatus()) {
+        console.log("Access Granted");
+       }
+    </script>
+    
+</body>
+</html>

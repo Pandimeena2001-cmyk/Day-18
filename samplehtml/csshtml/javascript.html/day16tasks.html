@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 16 Object Creation Practice</title>
+</head>
+<body>
+
+    <h1>Day 16 Object Creation Practice</h1>
+    <p>Open the Console and see the Output.</p>
+
+    <script>
+
+        //1. Simple Object Creation
+        const car = {
+            make: "Toyoto",
+            make1: "Camery",
+            year:2022
+        };
+
+        //2. Dot Notation Access
+        console.log("make:",car.make);
+
+        //3. Bracket Notation Access
+        const prop = "year";
+        console.log("year:",car[prop]);
+
+        //4. Add New Property
+        car.color = "Red";
+        console.log("Updated Car Object:",car);
+
+        //5. Nested Object
+        car.engine = {
+            hp: 200
+        };
+
+        //6. Access Nested Property
+        console.log("Horsepower:",car.engine.hp);
+
+        //7. Object Method
+        car.describe = function() {
+            return `This car is a ${this.make} ${this.model}`;
+        };
+
+        console.log(car.describe());
+
+        //8. Stringify
+        const dataPoint = {x: 10, y: 20};
+        const jsonString = JSON.stringify(dataPoint);
+        console.log("JSON String:",jsonString);
+
+        //9. Parsing
+        const parsedData = JSON.parse(jsonString);
+        console.log("Parsed Data x Value:",parsedData.x);
+
+        //10. Method Removal in JSON
+        const carJSON = JSON.stringify(car);
+        console.log("Car JSON (method removed):",carJSON);
+    </script>
+    
+</body>
+</html>

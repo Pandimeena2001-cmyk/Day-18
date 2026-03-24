@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Sidebar Laout</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+        }
+
+        .page-layout{
+            display: flex;
+            flex-direction: column;
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        main{
+            width: 100%;
+            background: white;
+            padding: 20px;
+            order: 1;
+        }
+
+        aside{
+            width: 100%;
+            background: #fafafa;
+            padding: 20px;
+            order: 2;
+        }
+
+        @media (min-width:992px){
+
+            .page-layout{
+                flex-direction: row;
+            }
+
+            main{
+                width: 70%;
+                order: 1;
+            }
+
+            aside{
+                width: 30%;
+                border: 2px solid #333;
+                order: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-layout">
+
+        <main>
+
+            <h2>Main Content</h2>
+            
+            <p>
+                This is the main content area of the page. On mobile devices,
+                this section appears first and takes the full width of the screen.
+            </p>
+
+            <p>
+                On larger screens such as desktops, the layout changes using
+                Flexbox so that the sidebar appears beside the main content.
+            </p>
+
+            <p>
+                This responsive layout is commonly used for blogs, news
+                websides, and documentation pages.
+            </p>
+        </main>
+
+        <aside>
+
+            <h3>Sidebar</h3>
+
+            <p>
+                This sidebar can contain additional information such as 
+                recent posts, advertisments, categories, or links.
+            </p>
+
+            <ul>
+                <li>Recent Post 1</li>
+                <li>Recent Post 2</li>
+                <li>Recent Post 3</li>
+            </ul>
+
+        </aside>
+
+    </div>
+    
+</body>
+</html>

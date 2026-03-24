@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Traffic Light Sequence Logic</title>
+</head>
+<body>
+
+    <h1>Traffic Light Sequence Logic</h1>
+    <p>Open the browser console to see the output.</p>
+
+    <script>
+       // 1. Current traffic light state
+let currentState = "red";
+
+// Variable to store next state
+let nextState;
+
+// 2. Switch statement to check currentState
+switch (currentState) {
+
+    case "red":
+        nextState = "green";
+        break;
+
+    case "yellow":
+        nextState = "red";
+        break;
+
+    case "green":
+        nextState = "yellow";
+        break;
+
+    default:
+        nextState = "invalid";
+}
+
+// 5. Display transition message
+console.log(`The light changes from ${currentState} to ${nextState}.`);
+
+</script>
+</body>
+</html>

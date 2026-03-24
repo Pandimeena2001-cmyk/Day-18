@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input Simulation</title>
+</head>
+<body>
+
+    <h1>User Input Simulation</h1>
+    <p>Open the Console to see the output.</p>
+
+    <script>
+
+        //1. Declare constants and variables
+        const CORRECT_PASSWORD = "select";
+        let attempts = 0;
+
+        //Variable to track success
+        let isSuccess = false;
+
+        //2. While loop (max 3 attempts)
+        while (attempts < 3) {
+
+            //Simulate success on second attempt (attempts === 1)
+            if (attempts === 1) {
+                isSuccess = true;
+                break;
+            }
+
+            //3. Check for third attempt (lock condition)
+            if (attempts === 2) {
+                console.log("Account locked.");
+                break;
+            }
+
+            //Failed attempt
+            attempts++;
+            console.log("Attempt failed, trying again.");
+        }
+
+        //4. Check success after loop
+        if  (isSuccess) {
+            console.log("Success: Password correct.");
+        }
+    </script>
+    
+</body>
+</html>

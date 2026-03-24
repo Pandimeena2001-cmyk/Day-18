@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Transfer Simulation</title>
+</head>
+<body>
+
+    <h1>Data Transfer Simulation</h1>
+    <p>Open the Console and See the Output.</p>
+
+    <script>
+
+        // 1. Create complex object
+const userData = {
+  id: 101,
+  name: "Meena",
+  preferences: {
+    theme: "dark",
+    notifications: true
+  },
+  permissions: ["read", "write", "delete"]
+};
+
+// 2. Convert to JSON string (simulate sending data)
+const sentDataString = JSON.stringify(userData);
+console.log("Sent Data String:", sentDataString);
+
+// 3. Server response (JSON string)
+const serverResponse = '{"status": "success", "code": 200}';
+
+// 4. Parse server response
+const statusObject = JSON.parse(serverResponse);
+console.log("Parsed Server Response:", statusObject);
+
+// 5. Verify status
+if (statusObject.status === "success") {
+  console.log("Data transfer verified!");
+} else {
+  console.log("Data transfer failed!");
+}
+    </script>
+   </body>
+</html> 

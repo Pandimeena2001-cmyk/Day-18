@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>Discount Calculator</title>
+</head>
+<body>
+
+    <h1>Discount Calculator</h1>
+    <p>Open the browser console to see the results.</p>
+
+    <script>
+
+        //1. Base price and membership level
+        const basePrice = 150;
+        const memberLevel = "Gold";
+
+        //2. Final price variable
+        let finalPrice = basePrice;
+
+        //3. Apply discount using if / else if / else
+        if (memberLevel === "Gold" && basePrice > 100) {
+            finalPrice = finalPrice * 0.8;
+        }
+        else if (memberLevel === "sliver") {
+            finalPrice = finalPrice * 0.9;
+        }
+        else {
+            console.log("No discount applied. Original Price:", basePrice);
+        }
+
+        //4. Display final price
+        console.log("Final Price:", finalPrice);
+    </script>
+    
+</body>
+</html>

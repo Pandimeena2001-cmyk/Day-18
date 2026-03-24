@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Footer Layout</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        footer{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #222;
+            color: white;
+            height: 200px;
+            padding: 20px;
+        }
+
+        .footer-col{
+            flex-grow: 1;
+            text-align: center;
+        }
+
+        .footer-col nav a{
+            display: block;
+            color: #ddd;
+            text-decoration: none;
+            margin: 5px 0;
+        }
+
+        .footer-col nav a:hover{
+            color: white;
+        }
+
+        .social-icons img{
+            width: 35px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <footer>
+
+        <div class="footer-col">
+        <h2>Site Links</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Info</h3>
+            <p>Email: meena@email.com</p>
+            <p>Phone: 89456755867</p>
+            <p>Location: Madurai, India</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <img src="877005727488907385.jpeg"  alt="Whatsapp">
+                <img src="Free download Instagram logo.jpeg" alt="instagram">
+                <img src="Youtube.jpeg" alt="Youtube">
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

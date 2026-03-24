@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Genration From Array</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+
+        #output-area {
+            margin-top: 50px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            background: #4CAF50;
+            color: white;
+            padding: 10px;
+            margin: 5px auto;
+            width: 200px;
+            border-radius: 8px;
+            transition: 0.3s; 
+        }
+
+        li:hover {
+            background: #45a049;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Dynamic List Generation</h1>
+
+    <div id="output-area"></div>
+
+    <script>
+        const menuItems = ["Home", "About", "Services", "Contact"];
+
+        const navList = document.createElement('ul');
+
+        menuItems.forEach(function(item) {
+            const listItem = document.createElement('li');
+
+            listItem.textContent = item;
+
+            navList.appendChild(listItem);
+        });
+
+        document.getElementById(`output-area`).appendChild(navList);
+    </script>
+    
+</body>
+</html>

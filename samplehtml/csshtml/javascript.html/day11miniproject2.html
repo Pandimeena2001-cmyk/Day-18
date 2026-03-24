@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>E-commerce Product Listing</title>
+</head>
+<body>
+
+<h1>E-commerce Product Listing</h1>
+<p>Open the browser console to see the output.</p>
+
+<script>
+    // 1. Product name and Product ID using const
+const productName = "Wireless Mouse";
+const PRODUCT_SKU = "WM12345";
+
+// 2. Inventory count using let
+let inventoryCount = 20;
+
+// 3. Boolean variable to check availability
+const isAvailable = inventoryCount > 0;
+
+// 4. Product tags stored in an array
+const productTags = ["new", "sale", "tech"];
+
+// 5. Display product availability and number of tags
+console.log(`Product: ${productName}`);
+console.log(`Product ID: ${PRODUCT_SKU}`);
+console.log(`Is the product available? ${isAvailable}`);
+console.log(`Number of product tags: ${productTags.length}`);
+</script>
+
+</body>
+</html>
